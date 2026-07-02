@@ -1,0 +1,154 @@
+*{
+    box-sizing:border-box;
+}
+
+body{
+    margin:0;
+    background:#f4f8f4;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+/* ===================== */
+
+.page-title{
+
+    width:90%;
+    max-width:1100px;
+
+    margin:40px auto 25px;
+
+    background:#1B5E20;
+
+    color:white;
+
+    text-align:center;
+
+    padding:18px;
+
+    border-radius:15px;
+
+    box-shadow:0 6px 15px rgba(0,0,0,.15);
+}
+
+/* ===================== */
+
+.table-container{
+
+    width:90%;
+    max-width:1100px;
+
+    margin:auto;
+
+    background:#F1F8E9;
+
+    border:3px solid #1B5E20;
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+    box-shadow:0 6px 15px rgba(0,0,0,.1);
+}
+
+/* ===================== */
+
+.students-table{
+
+    width:100%;
+
+    border-collapse:collapse;
+}
+
+/* ===================== */
+
+.students-table thead{
+
+    background:#1B5E20;
+
+    color:white;
+}
+
+.students-table th{
+
+    padding:18px;
+
+    font-size:18px;
+
+    text-align:left;
+}
+
+/* ===================== */
+
+.students-table td{
+
+    padding:16px 18px;
+
+    border-bottom:1px solid #d7e9d2;
+
+    font-size:16px;
+}
+
+/* ===================== */
+
+.students-table tbody tr{
+
+    transition:.2s;
+}
+
+.students-table tbody tr:hover{
+
+    background:#dcedc8;
+
+    cursor:pointer;
+}
+
+/* ===================== */
+
+.students-table a{
+
+    display:block;
+
+    width:100%;
+
+    text-decoration:none;
+
+    color:#1B5E20;
+
+    font-weight:600;
+}
+
+.students-table a:hover{
+
+    color:#2E7D32;
+}
+
+/* ===================== */
+
+.students-table tbody tr:nth-child(even){
+
+    background:#fbfef9;
+}
+
+.students-table tbody tr:last-child td{
+
+    border-bottom:none;
+}
+
+/* ===================== */
+
+@media(max-width:700px){
+
+    .students-table th,
+    .students-table td{
+
+        padding:12px;
+
+        font-size:14px;
+    }
+
+    .page-title{
+
+        font-size:24px;
+    }
+
+}
